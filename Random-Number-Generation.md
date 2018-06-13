@@ -19,8 +19,8 @@ The game uses [[Subsystem|Subsystems]] 1 to perform RNG calculations. Here is th
   ROR $E4,x                                 ; $1EDB5D | rotate right with random carry
   INX                                       ; $1EDB5F |\
   DEY                                       ; $1EDB60 | | rotate all 4 RNG addresses
-  BNE .loop_RNG                             ; $1EDB61 |/  $E4~$E7```
-
+  BNE .loop_RNG                             ; $1EDB61 |/  $E4~$E7
+```
 The primary function for changing RNG each frame is the rotate right. Each RNG address gets rotated right once each frame. Since rotate uses the carry bit, this means it is similar to a full 32-bit shift, since the rotate will carry on the last bit that was lopped off of the last rotate.
 
 To introduce a bit of extra randomness into this operation, the carry bit starts either cleared or set based on the result of $E4 and $E5's second lowest bits XOR'd together. As it states in the code comments, if both bits are off or on, the carry starts off at 0, otherwise 1. This bit will get shifted into $E4 to start off the whole operation. Then $E5~$E7 simply takes from the last bit of the previous.

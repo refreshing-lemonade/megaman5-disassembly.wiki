@@ -30,4 +30,5 @@ Instances of RNG used in the game:
 * Eddie drops
 * Falling rocks' spawn position in Star Man stage
 * Falling crystals' time between spawns in Crystal Man stage
+* Mini MET bounce speeds
 * All bosses use RNG for AI except: Napalm Man, Gravity Man, Dark Man 1, Dark Man 2

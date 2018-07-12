@@ -1,4 +1,7 @@
 # Spawn Positions
+![](https://i.imgur.com/NruRvbU.jpg)
+This graphic (credit to BaronHaynes for making) depicts spawning possible positions and odds. The brighter the Wily, the more likely he is to spawn at that particular spot.
+
 Wily Capsule spawning first performs an RNG roll to determine height:
 
 ```
@@ -40,7 +43,3 @@ wily_capsule_spawn_x_pos:
 ```
 
 This means the highest 4 spawns have a bias toward X position $50 and $B0 (mid-right and mid-left), whereas the lower spawns have no bias; they either select a clean 1/4 chance between $30, $D0, $50, and $B0, or simply a 50/50 between $30 and $D0 (far left and far right).
-
-This graphic (credit to BaronHaynes for making) depicts spawning possible positions and odds. The brighter the Wily, the more likely he is to spawn at that particular spot:
-
-![](https://i.imgur.com/NruRvbU.jpg)

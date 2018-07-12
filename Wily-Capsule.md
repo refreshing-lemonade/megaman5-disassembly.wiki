@@ -1,5 +1,5 @@
 # Spawn Positions
-![](https://i.imgur.com/NruRvbU.jpg)  
+![](https://i.imgur.com/iHuoosZ.png)  
 This graphic (credit to BaronHaynes for making) depicts spawning possible positions and odds. The brighter the Wily, the more likely he is to spawn at that particular spot.
 
 Wily Capsule spawning first performs an RNG roll to determine height:
